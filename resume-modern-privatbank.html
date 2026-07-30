@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Резюме - Пархоменко Анна Яківна</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #2c3e50;
+            background: #ecf0f1;
+        }
+        .container {
+            max-width: 900px;
+            margin: 20px auto;
+            background: #fff;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+            display: grid;
+            grid-template-columns: 300px 1fr;
+        }
+        .sidebar {
+            background: linear-gradient(135deg, #2c3e50 0%, #3498db 100%);
+            color: #fff;
+            padding: 30px;
+        }
+        .main {
+            padding: 30px;
+        }
+        .photo {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            margin: 0 auto 20px;
+            overflow: hidden;
+            border: 4px solid rgba(255,255,255,0.3);
+        }
+        .photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .name {
+            text-align: center;
+            font-size: 22px;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        .title {
+            text-align: center;
+            font-size: 14px;
+            opacity: 0.9;
+            margin-bottom: 30px;
+        }
+        .sidebar h3 {
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin: 25px 0 15px 0;
+            padding-bottom: 5px;
+            border-bottom: 2px solid rgba(255,255,255,0.3);
+        }
+        .contact-item {
+            display: flex;
+            align-items: center;
+            margin: 10px 0;
+            font-size: 13px;
+        }
+        .contact-item .icon {
+            width: 30px;
+            text-align: center;
+            margin-right: 10px;
+        }
+        .skill-bar {
+            margin: 10px 0;
+        }
+        .skill-name {
+            font-size: 13px;
+            margin-bottom: 5px;
+        }
+        .skill-level {
+            height: 6px;
+            background: rgba(255,255,255,0.2);
+            border-radius: 3px;
+            overflow: hidden;
+        }
+        .skill-fill {
+            height: 100%;
+            background: #fff;
+            border-radius: 3px;
+        }
+        .language-item {
+            display: flex;
+            justify-content: space-between;
+            font-size: 13px;
+            margin: 8px 0;
+        }
+        .main h2 {
+            color: #3498db;
+            font-size: 18px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin: 0 0 20px 0;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #3498db;
+        }
+        .section {
+            margin-bottom: 30px;
+        }
+        .job {
+            margin-bottom: 25px;
+            position: relative;
+            padding-left: 20px;
+        }
+        .job::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 8px;
+            width: 10px;
+            height: 10px;
+            background: #3498db;
+            border-radius: 50%;
+        }
+        .job-title {
+            font-weight: bold;
+            font-size: 16px;
+            color: #2c3e50;
+        }
+        .job-meta {
+            color: #7f8c8d;
+            font-size: 13px;
+            margin: 5px 0;
+        }
+        .job ul {
+            margin: 10px 0 0 20px;
+            font-size: 14px;
+        }
+        .job li {
+            margin: 5px 0;
+        }
+        .achievement-badge {
+            display: inline-block;
+            background: #27ae60;
+            color: #fff;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 12px;
+            margin: 5px 5px 5px 0;
+        }
+        .education {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+        .education-current {
+            background: #e8f5e9;
+            border-left: 4px solid #27ae60;
+        }
+        .education-badge {
+            display: inline-block;
+            background: #27ae60;
+            color: #fff;
+            padding: 3px 10px;
+            border-radius: 10px;
+            font-size: 11px;
+            margin-left: 10px;
+        }
+        .qualities-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .quality-tag {
+            background: #e8f4f8;
+            color: #3498db;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 13px;
+        }
+        @media print {
+            body {
+                background: #fff;
+            }
+            .container {
+                box-shadow: none;
+                margin: 0;
+            }
+        }
+        @media (max-width: 768px) {
+            .container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <aside class="sidebar">
+            <div class="photo">
+                <img src="photo.jpg" alt="Пархоменко Анна Яківна">
+            </div>
+            <h1 class="name">Пархоменко Анна Яківна</h1>
+            <p class="title">Програміст / Спеціаліст з розробки ПЗ</p>
+            
+            <h3>Контакти</h3>
+            <div class="contact-item">
+                <span class="icon">📞</span>
+                <span>+380636781570</span>
+            </div>
+            <div class="contact-item">
+                <span class="icon">✉️</span>
+                <span>anna.parkhomenko@privatbank.ua</span>
+            </div>
+            <div class="contact-item">
+                <span class="icon">📅</span>
+                <span>21.07.1993</span>
+            </div>
+            
+            <h3>Навички</h3>
+            <div class="skill-bar">
+                <div class="skill-name">JavaScript / Node-RED</div>
+                <div class="skill-level"><div class="skill-fill" style="width: 90%"></div></div>
+            </div>
+            <div class="skill-bar">
+                <div class="skill-name">HTML / CSS</div>
+                <div class="skill-level"><div class="skill-fill" style="width: 80%"></div></div>
+            </div>
+            <div class="skill-bar">
+                <div class="skill-name">Java</div>
+                <div class="skill-level"><div class="skill-fill" style="width: 30%"></div></div>
+            </div>
+            <div class="skill-bar">
+                <div class="skill-name">PostgreSQL / Redis</div>
+                <div class="skill-level"><div class="skill-fill" style="width: 75%"></div></div>
+            </div>
+            
+            <h3>Мови</h3>
+            <div class="language-item">
+                <span>Українська</span>
+                <span>Вільно</span>
+            </div>
+            <div class="language-item">
+                <span>Англійська</span>
+                <span>Базовий</span>
+            </div>
+        </aside>
+        
+        <main class="main">
+            <section class="section">
+                <h2>Досвід роботи</h2>
+                
+                <div class="job">
+                    <div class="job-title">Спеціаліст з розробки ПЗ (програміст)</div>
+                    <div class="job-meta">ПриватБанк | грудень 2021 — по теперішній час</div>
+                    <p style="margin-top: 10px; font-size: 14px;"><strong>Поточна посада:</strong> Спеціаліст з розробки ПЗ Управління автоматизації підтримки та розробки цифрових каналів ГО</p>
+                    <p style="margin: 10px 0 5px 0; font-size: 13px; color: #7f8c8d;"><strong>Стек:</strong> JavaScript, Node-RED, Java, PostgreSQL, Redis, HTML, CSS</p>
+                    <ul>
+                        <li>Розробка нового та підтримка діючого функціоналу</li>
+                        <li>Виправлення багів та оптимізація продуктивності</li>
+                        <li>Розробка та підтримка unit-тестів</li>
+                        <li>Створення процесів автоматизації на базі Node-RED</li>
+                        <li>Адміністрування класифікатора HelpDesk</li>
+                    </ul>
+                </div>
+                
+                <div class="job">
+                    <div class="job-title">Оператор HelpDesk / Старший спеціаліст</div>
+                    <div class="job-meta">ПриватБанк, Департамент HelpDesk | листопад 2018 — листопад 2021</div>
+                    <ul>
+                        <li>Відпрацювання тематики "Комунікаційний календар"</li>
+                        <li>Робота з InCut Designer, ПК Промінь, sFTP</li>
+                        <li>Редагування комунікацій, усунення помилок</li>
+                    </ul>
+                    <div style="margin-top: 10px;">
+                        <span class="achievement-badge">🏆 Найкращий результат Q2 2019</span>
+                        <span class="achievement-badge">🏆 Найкращий наставник Q4 2019</span>
+                    </div>
+                </div>
+                
+                <div class="job">
+                    <div class="job-title">Спеціаліст з проблемної заборгованості</div>
+                    <div class="job-meta">ПриватБанк, Soft Collection | вересень 2015 — листопад 2018</div>
+                    <ul>
+                        <li>Повернення проблемної заборгованості (90+ днів)</li>
+                        <li>Стягнення простроченої суми боргу</li>
+                    </ul>
+                </div>
+            </section>
+            
+            <section class="section">
+                <h2>Освіта</h2>
+                <div class="education education-current">
+                    <strong>GoIT — Fullstack Developer</strong>
+                    <span class="education-badge">В процесі</span><br>
+                    <span style="color: #7f8c8d; font-size: 14px;">Курс повного циклу веб-розробки</span>
+                </div>
+                <div class="education">
+                    <strong>Дніпропетровський аграрно-економічний університет</strong><br>
+                    <span style="color: #7f8c8d;">2010–2016 | Інженерно-технологічний факультет</span><br>
+                    Кваліфікація: інженер-технолог (спеціаліст)
+                </div>
+            </section>
+            
+            <section class="section">
+                <h2>Особисті якості</h2>
+                <div class="qualities-list">
+                    <span class="quality-tag">Відповідальність</span>
+                    <span class="quality-tag">Цілеспрямованість</span>
+                    <span class="quality-tag">Стресостійкість</span>
+                    <span class="quality-tag">Швидка навчуваність</span>
+                    <span class="quality-tag">Орієнтація на результат</span>
+                </div>
+            </section>
+        </main>
+    </div>
+</body>
+</html>
